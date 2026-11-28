@@ -1,70 +1,56 @@
-body{
-    background-color: #a6a6d7;
+body {
+    background-color: #0b1f3a;
+    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
     text-align: center;
 }
-h1{
-    color:darkslateblue;
+
+h1,
+h2 {
+    color: #ffffff;
 }
-h2{
-    color:darkslateblue;
-}
-#game{
+
+#game {
     width: 19rem;
     height: 19rem;
-    background-color:color-mix(in srgb, blue 50%, turquoise 50%);
-    margin:auto;
+    background-color: #1a365d;
+    margin: auto;
     padding-left: .75rem;
     padding-top: .75rem;
+    border: 2px solid #ffffff;
+    border-radius: .5rem;
 }
-.square{
+
+.square {
     width: 4rem;
     height: 4rem;
     margin: .25rem;
     float: left;
-    background-color:dodgerblue;
+    background-color: #dbeafe;
     text-align: center;
+    border-radius: .25rem;
 }
 
-.tile{
+.tile {
     width: 4rem;
     height: 3.25rem;
     position: absolute;
     padding-top: .75rem;
     font-size: 2rem;
-    color:black;
-    text-align:center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 700;
+    color: #0b1f3a;
+    text-align: center;
 }
-.v2{
-    background-color:pink;
-}
-.v4{
-    background-color:palevioletred;
-}
-.v8{
-    background-color:hotpink;
-}
-.v16{
-    background-color:lightcoral;
-}
-.v32{
-    background-color:darkorchid;
-}
-.v64{
-    background-color:darkmagenta;
-}
-.v128{
-    background-color:fuchsia;
-}
-.v256{
-    background-color:rebeccapurple;
-}
-.v512{
-    background-color:black;
-    color: white;
-}
-.v1024{
-   background-color: darkgoldenrod; 
-}
-.v2048{
-    background-color: gold; 
- }
+
+.v2 { background-color: #eff6ff; }
+.v4 { background-color: #dbeafe; }
+.v8 { background-color: #bfdbfe; }
+.v16 { background-color: #93c5fd; }
+.v32 { background-color: #60a5fa; }
+.v64 { background-color: #3b82f6; color: #ffffff; }
+.v128 { background-color: #2563eb; color: #ffffff; }
+.v256 { background-color: #1d4ed8; color: #ffffff; }
+.v512 { background-color: #1e40af; color: #ffffff; }
+.v1024 { background-color: #1e3a8a; color: #ffffff; }
+.v2048 { background-color: #ffffff; color: #0b1f3a; }
