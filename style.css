@@ -1,0 +1,70 @@
+body{
+    background-color: #a6a6d7;
+    text-align: center;
+}
+h1{
+    color:darkslateblue;
+}
+h2{
+    color:darkslateblue;
+}
+#game{
+    width: 19rem;
+    height: 19rem;
+    background-color:color-mix(in srgb, blue 50%, turquoise 50%);
+    margin:auto;
+    padding-left: .75rem;
+    padding-top: .75rem;
+}
+.square{
+    width: 4rem;
+    height: 4rem;
+    margin: .25rem;
+    float: left;
+    background-color:dodgerblue;
+    text-align: center;
+}
+
+.tile{
+    width: 4rem;
+    height: 3.25rem;
+    position: absolute;
+    padding-top: .75rem;
+    font-size: 2rem;
+    color:black;
+    text-align:center;
+}
+.v2{
+    background-color:pink;
+}
+.v4{
+    background-color:palevioletred;
+}
+.v8{
+    background-color:hotpink;
+}
+.v16{
+    background-color:lightcoral;
+}
+.v32{
+    background-color:darkorchid;
+}
+.v64{
+    background-color:darkmagenta;
+}
+.v128{
+    background-color:fuchsia;
+}
+.v256{
+    background-color:rebeccapurple;
+}
+.v512{
+    background-color:black;
+    color: white;
+}
+.v1024{
+   background-color: darkgoldenrod; 
+}
+.v2048{
+    background-color: gold; 
+ }
